@@ -185,7 +185,7 @@ if st.button("Run Search", type="primary"):
 
 st.header("3. Sorting")
 sort_col = st.selectbox("Sorting column", df.columns.tolist(), key="sort_column")
-order = st.radio("Order", ["Ascending", "Descending"], horizontal=True)
+order = st.radio("Order", ["Ascending"], horizontal=True)
 if st.button("Sort Dataset"):
     rows = [row for _, row in df.iterrows()]
     quick_sort(rows, lambda row: sort_key(row[sort_col]), reverse=(order == "Descending"))
